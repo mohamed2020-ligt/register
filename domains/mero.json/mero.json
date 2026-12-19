@@ -1,0 +1,12 @@
+{
+  "owner": {
+    "username": "mohamed2020-ligt",
+    "email": "mohamed2020@example.com"
+  },
+  "record": {
+    "NS": [
+      "gracie.ns.cloudflare.com",
+      "piers.ns.cloudflare.com"
+    ]
+  }
+}
